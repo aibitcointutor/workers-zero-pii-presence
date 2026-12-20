@@ -1,0 +1,39 @@
+{
+  "name": "workers-zero-pii-presence",
+  "version": "1.0.0",
+  "description": "Provably zero-cookie, zero-IP, zero-disk-write RAM-only live concurrent visitor counter for Cloudflare Durable Objects, Workers, Hono, and modern browsers.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "durable-objects",
+    "privacy",
+    "zero-pii",
+    "gdpr",
+    "live-presence",
+    "analytics",
+    "cookie-free"
+  ],
+  "homepage": "https://aibitcointutor.com/open-source",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aibitcointutor/workers-zero-pii-presence.git"
+  },
+  "author": "AI Bitcoin Tutor <support@aibitcointutor.com> (https://aibitcointutor.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
